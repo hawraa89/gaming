@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game of Colors - Coloring Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Game of Colors</h1>
+            <p>Choose a template and start coloring!</p>
+        </header>
+        
+        <main>
+            <section class="templates-section">
+                <h2>Choose a Template</h2>
+                <div class="templates-grid">
+                    <div class="template-card" data-template="flower">
+                        <div class="template-preview">
+                            <svg viewBox="0 0 200 200">
+                                <circle cx="100" cy="100" r="30" fill="#FFB6C1" stroke="#333" stroke-width="2"/>
+                                <circle cx="70" cy="70" r="25" fill="#FF69B4" stroke="#333" stroke-width="2"/>
+                                <circle cx="130" cy="70" r="25" fill="#FF69B4" stroke="#333" stroke-width="2"/>
+                                <circle cx="70" cy="130" r="25" fill="#FF69B4" stroke="#333" stroke-width="2"/>
+                                <circle cx="130" cy="130" r="25" fill="#FF69B4" stroke="#333" stroke-width="2"/>
+                                <circle cx="100" cy="60" r="25" fill="#FF69B4" stroke="#333" stroke-width="2"/>
+                                <circle cx="100" cy="140" r="25" fill="#FF69B4" stroke="#333" stroke-width="2"/>
+                                <circle cx="60" cy="100" r="25" fill="#FF69B4" stroke="#333" stroke-width="2"/>
+                                <circle cx="140" cy="100" r="25" fill="#FF69B4" stroke="#333" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>Flower</h3>
+                    </div>
+                    
+                    <div class="template-card" data-template="cartoon-cat">
+                        <div class="template-preview">
+                            <svg viewBox="0 0 200 200">
+                                <ellipse cx="100" cy="120" rx="40" ry="35" fill="#FFA500" stroke="#333" stroke-width="2"/>
+                                <circle cx="100" cy="80" r="35" fill="#FFA500" stroke="#333" stroke-width="2"/>
+                                <polygon points="70,60 80,30 90,50" fill="#FFA500" stroke="#333" stroke-width="2"/>
+                                <polygon points="110,50 120,30 130,60" fill="#FFA500" stroke="#333" stroke-width="2"/>
+                                <circle cx="85" cy="75" r="8" fill="#333"/>
+                                <circle cx="115" cy="75" r="8" fill="#333"/>
+                                <polygon points="100,85 95,95 105,95" fill="#FF69B4"/>
+                                <line x1="100" y1="95" x2="100" y2="105" stroke="#333" stroke-width="2"/>
+                                <circle cx="70" cy="110" r="15" fill="#FFA500" stroke="#333" stroke-width="2"/>
+                                <circle cx="130" cy="110" r="15" fill="#FFA500" stroke="#333" stroke-width="2"/>
+                                <line x1="60" y1="110" x2="50" y2="100" stroke="#333" stroke-width="2"/>
+                                <line x1="140" y1="110" x2="150" y2="100" stroke="#333" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>Cat</h3>
+                    </div>
+                    
+                    <div class="template-card" data-template="cartoon-butterfly">
+                        <div class="template-preview">
+                            <svg viewBox="0 0 200 200">
+                                <ellipse cx="100" cy="100" rx="8" ry="25" fill="#8B4513" stroke="#333" stroke-width="2"/>
+                                <ellipse cx="70" cy="90" rx="25" ry="20" fill="#9370DB" stroke="#333" stroke-width="2"/>
+                                <ellipse cx="130" cy="90" rx="25" ry="20" fill="#9370DB" stroke="#333" stroke-width="2"/>
+                                <ellipse cx="70" cy="110" rx="20" ry="15" fill="#FF69B4" stroke="#333" stroke-width="2"/>
+                                <ellipse cx="130" cy="110" rx="20" ry="15" fill="#FF69B4" stroke="#333" stroke-width="2"/>
+                                <circle cx="95" cy="85" r="3" fill="#333"/>
+                                <circle cx="105" cy="85" r="3" fill="#333"/>
+                            </svg>
+                        </div>
+                        <h3>Butterfly</h3>
+                    </div>
+                    
+                    <div class="template-card" data-template="heart">
+                        <div class="template-preview">
+                            <svg viewBox="0 0 200 200">
+                                <path d="M100,130 C80,110 50,90 50,65 C50,50 60,40 75,40 C85,40 95,45 100,55 C105,45 115,40 125,40 C140,40 150,50 150,65 C150,90 120,110 100,130 Z" fill="#FF69B4" stroke="#333" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>Heart</h3>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="drawing-section" id="drawingSection" style="display: none;">
+                <div class="drawing-controls">
+                    <div class="color-palette">
+                        <h3>Colors</h3>
+                        <div class="colors-grid">
+                            <div class="color-btn" data-color="#FF0000" style="background-color: #FF0000;"></div>
+                            <div class="color-btn" data-color="#FFA500" style="background-color: #FFA500;"></div>
+                            <div class="color-btn" data-color="#FFFF00" style="background-color: #FFFF00;"></div>
+                            <div class="color-btn" data-color="#00FF00" style="background-color: #00FF00;"></div>
+                            <div class="color-btn" data-color="#00FFFF" style="background-color: #00FFFF;"></div>
+                            <div class="color-btn" data-color="#0000FF" style="background-color: #0000FF;"></div>
+                            <div class="color-btn" data-color="#FF00FF" style="background-color: #FF00FF;"></div>
+                            <div class="color-btn" data-color="#8B4513" style="background-color: #8B4513;"></div>
+                            <div class="color-btn" data-color="#000000" style="background-color: #000000;"></div>
+                            <div class="color-btn" data-color="#FFFFFF" style="background-color: #FFFFFF; border: 1px solid #ccc;"></div>
+                            <div class="color-btn" data-color="#FFB6C1" style="background-color: #FFB6C1;"></div>
+                            <div class="color-btn" data-color="#FF69B4" style="background-color: #FF69B4;"></div>
+                            <div class="color-btn" data-color="#DDA0DD" style="background-color: #DDA0DD;"></div>
+                            <div class="color-btn" data-color="#9370DB" style="background-color: #9370DB;"></div>
+                            <div class="color-btn" data-color="#87CEEB" style="background-color: #87CEEB;"></div>
+                            <div class="color-btn" data-color="#98FB98" style="background-color: #98FB98;"></div>
+                        </div>
+                        <input type="color" id="customColor" class="custom-color">
+                    </div>
+                    
+                    <div class="brush-tools">
+                        <h3>Brush Size</h3>
+                        <div class="brush-sizes">
+                            <button class="brush-size" data-size="2">Small</button>
+                            <button class="brush-size active" data-size="5">Medium</button>
+                            <button class="brush-size" data-size="10">Large</button>
+                            <button class="brush-size" data-size="20">XLarge</button>
+                        </div>
+                        
+                        <h3>Tools</h3>
+                        <div class="tools">
+                            <button class="tool-btn active" data-tool="brush">Brush</button>
+                            <button class="tool-btn" data-tool="fill">Fill</button>
+                            <button class="tool-btn" data-tool="eraser">Eraser</button>
+                        </div>
+                    </div>
+                    
+                    <div class="action-buttons">
+                        <button id="clearBtn">Clear</button>
+                        <button id="saveBtn">Save</button>
+                        <button id="backBtn">Back to Templates</button>
+                    </div>
+                </div>
+                
+                <div class="canvas-container">
+                    <canvas id="drawingCanvas" width="800" height="600"></canvas>
+                </div>
+            </section>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
